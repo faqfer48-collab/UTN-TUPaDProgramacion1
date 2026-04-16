@@ -1,3 +1,4 @@
+#Ejemplo para poder probar lo de commit
 #Ejercicio 1:
 total_sin_descuentos = 0
 total_con_descuentos = 0.0
